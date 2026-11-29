@@ -40,7 +40,8 @@ async function startServer() {
         if (
           origin.includes('localhost') ||
           origin.includes('127.0.0.1') ||
-          origin.endsWith('.run.app') ||
+          origin.endsWith('.run.app')
+          origin.endsWith('.onrender.com') ||
           origin === env.clientUrl
         ) {
           return callback(null, true);
