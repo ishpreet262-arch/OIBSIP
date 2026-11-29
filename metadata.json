@@ -1,0 +1,8 @@
+{
+  "name": "Fornace Artisan Pizza",
+  "description": "Full-stack artisan pizza delivery and real-time kitchen inventory management platform with custom pizza builder, Razorpay test payments, and admin operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
